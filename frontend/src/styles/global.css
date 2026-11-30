@@ -219,3 +219,11 @@ a:hover { color: var(--color-primary-hover); }
   animation: shimmer 1.4s ease infinite;
   border-radius: var(--radius-md);
 }
+
+/* ─── Print ──────────────────────────────────────── */
+@media print {
+  aside, header, body::after { display: none !important; }
+  html, body, #root, #root * { overflow: visible !important; }
+  #root, #root > div, #root main { height: auto !important; }
+  body { background: #fff !important; }
+}

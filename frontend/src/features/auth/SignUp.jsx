@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { motion } from "framer-motion";
 import toast from "react-hot-toast";
-import { User, Mail, Phone, Lock, Eye, EyeOff, Zap } from "lucide-react";
+import { User, Mail, Phone, Lock, Eye, EyeOff } from "lucide-react";
 import { registerUser } from "../../services/api/authService";
 import { loginSuccess } from "../../redux/slices/sessionSlice";
 import Button from "../../components/ui/Button";
@@ -66,7 +66,7 @@ const SignUp = () => {
         transition={{ duration: 0.35, ease: "easeOut" }}
       >
         <div className={styles.logoRow}>
-          <div className={styles.logoIcon}><Zap size={20} color="var(--color-on-primary)" /></div>
+          <div className={styles.logoIcon}><img src="/taskHive.png" alt="TaskHive logo" className={styles.logoImg} /></div>
           <span className={styles.logoText}>TaskHive</span>
         </div>
 

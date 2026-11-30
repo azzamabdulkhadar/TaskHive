@@ -4,6 +4,7 @@ import { useDispatch, useSelector } from "react-redux";
 import {
   LayoutDashboard, Sun, StickyNote, CalendarDays, Users,
   Settings, LogOut, ChevronLeft, ChevronRight, Activity,
+  Percent, GraduationCap, ClipboardList, Contact,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { logoutSuccess } from "../../redux/slices/sessionSlice";
@@ -17,6 +18,11 @@ const NAV_ITEMS = [
   { label: "Events",    icon: CalendarDays,    to: "/app/events"    },
   { label: "Engagements", icon: Users,           to: "/app/leads"     },
   { label: "Activity",  icon: Activity,        to: "/app/activity"  },
+  { section: "Campus" },
+  { label: "Attendance",       icon: Percent,       to: "/app/attendance" },
+  { label: "GPA Calculator",   icon: GraduationCap, to: "/app/gpa"        },
+  { label: "Exam Timetable",   icon: ClipboardList, to: "/app/exams"      },
+  { label: "College Contacts", icon: Contact,       to: "/app/contacts"   },
 ];
 
 const Sidebar = () => {
@@ -67,7 +73,11 @@ const Sidebar = () => {
 
       {/* Navigation */}
       <nav className={styles.nav}>
-        {NAV_ITEMS.map(({ label, icon: Icon, to }) => (
+        {NAV_ITEMS.map(({ label, icon: Icon, to, section }) => section ? (
+          <div key={section} className={styles.navSection}>
+            {collapsed ? <span className={styles.navSectionLine} /> : section}
+          </div>
+        ) : (
           <NavLink
             key={to}
             to={to}

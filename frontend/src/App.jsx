@@ -17,6 +17,10 @@ const Leads     = lazy(() => import("./features/leads/Leads"));
 const LeadDetail = lazy(() => import("./features/leads/LeadDetail"));
 const ActivityPage = lazy(() => import("./features/activity/Activity"));
 const Settings  = lazy(() => import("./features/settings/Settings"));
+const Attendance = lazy(() => import("./features/campus/Attendance"));
+const Gpa        = lazy(() => import("./features/campus/Gpa"));
+const Exams      = lazy(() => import("./features/campus/Exams"));
+const CollegeContacts = lazy(() => import("./features/campus/CollegeContacts"));
 
 // Page loading fallback
 const PageSkeleton = () => (
@@ -71,6 +75,10 @@ function App() {
               <Route path="/app/leads/:id" element={<LeadDetail />} />
               <Route path="/app/activity"  element={<ActivityPage />} />
               <Route path="/app/settings"  element={<Settings />} />
+              <Route path="/app/attendance" element={<Attendance />} />
+              <Route path="/app/gpa"        element={<Gpa />} />
+              <Route path="/app/exams"      element={<Exams />} />
+              <Route path="/app/contacts"   element={<CollegeContacts />} />
               <Route path="/app"           element={<Navigate to="/app/dashboard" replace />} />
             </Route>
           </Route>
