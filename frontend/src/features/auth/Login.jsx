@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { motion } from "framer-motion";
 import toast from "react-hot-toast";
-import { Mail, Lock, Eye, EyeOff, Zap } from "lucide-react";
+import { Mail, Lock, Eye, EyeOff } from "lucide-react";
 import { loginUser } from "../../services/api/authService";
 import { loginSuccess } from "../../redux/slices/sessionSlice";
 import Button from "../../components/ui/Button";
@@ -60,7 +60,7 @@ const Login = () => {
       >
         {/* Logo */}
         <div className={styles.logoRow}>
-          <div className={styles.logoIcon}><Zap size={20} color="var(--color-on-primary)" /></div>
+          <div className={styles.logoIcon}><img src="/taskHive.png" alt="TaskHive logo" className={styles.logoImg} /></div>
           <span className={styles.logoText}>TaskHive</span>
         </div>
 
