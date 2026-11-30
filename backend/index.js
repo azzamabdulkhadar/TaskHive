@@ -9,7 +9,7 @@ const path = require("path");
 const crypto = require("crypto");
 const fs = require("fs");
 
-const { UserRouter, NoteRouter, LeadRouter, EventRouter, ActivityRouter, DayTaskRouter } = require("./router");
+const { UserRouter, NoteRouter, LeadRouter, EventRouter, ActivityRouter, DayTaskRouter, ExamRouter, CollegeContactRouter } = require("./router");
 const { errorHandler } = require("./middleware");
 
 const app = express();
@@ -185,6 +185,8 @@ app.use("/api/v1/leads", LeadRouter);
 app.use("/api/v1/events", EventRouter);
 app.use("/api/v1/activity", ActivityRouter);
 app.use("/api/v1/day-tasks", DayTaskRouter);
+app.use("/api/v1/exams", ExamRouter);
+app.use("/api/v1/college-contacts", CollegeContactRouter);
 
 // ─── 404 Handler ──────────────────────────────────────────────────────────────
 app.use((req, res) => {
