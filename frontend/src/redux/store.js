@@ -4,9 +4,13 @@ import storage from "redux-persist/lib/storage";
 
 import sessionReducer from "./slices/sessionSlice";
 import themeReducer   from "./slices/themeSlice";
+import migrateStorage from "./migrateStorage";
+
+// Must run before persistStore() reads saved state
+migrateStorage();
 
 const persistConfig = {
-  key: "taskhive",
+  key: "studydesk",
   storage,
   whitelist: ["session", "theme"],
 };

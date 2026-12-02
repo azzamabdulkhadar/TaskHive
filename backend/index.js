@@ -149,7 +149,7 @@ if (process.env.NODE_ENV !== "production") {
 
 // ─── Health Check ─────────────────────────────────────────────────────────────
 app.get("/", (req, res) => {
-  res.json({ success: true, message: "TaskHive API is running", data: null });
+  res.json({ success: true, message: "StudyDesk API is running", data: null });
 });
 
 // ─── File Upload Endpoint ─────────────────────────────────────────────────────
@@ -203,5 +203,5 @@ app.use(errorHandler);
 // ─── Start Server ─────────────────────────────────────────────────────────────
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
-  console.log(`🚀 TaskHive API running on port ${PORT}`);
+  console.log(`🚀 StudyDesk API running on port ${PORT}`);
 });

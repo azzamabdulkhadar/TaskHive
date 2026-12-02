@@ -73,7 +73,7 @@ const useEventReminders = () => {
 
             const notif = new Notification(`📅 ${ev.title}`, {
               body: `${ev.title} ${offsetLabel}.`,
-              icon: "/taskHive.png",
+              icon: "/logo.png",
               tag:  notifKey,      // deduplicates on OSes that support it
               requireInteraction: false,
             });

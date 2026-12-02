@@ -8,7 +8,7 @@ import axios from "axios";
  * conflict with the default JSON instance.
  */
 export const uploadFile = async (file) => {
-  const token = localStorage.getItem("th_token");
+  const token = localStorage.getItem("sd_token");
 
   const form = new FormData();
   form.append("file", file);

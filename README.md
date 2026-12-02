@@ -1,4 +1,4 @@
-# TaskHive
+# StudyDesk
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-Stack-green" />
@@ -9,9 +9,9 @@
   <img src="https://img.shields.io/badge/Redux-Toolkit-764abc" />
 </p>
 
-TaskHive is a personal workspace for planning your day, keeping notes, tracking events and the people you deal with, and handling everyday college tasks. It is a full-stack MERN app with JWT authentication, per-user data, and light and dark themes.
+StudyDesk is a personal workspace for students: plan your day, keep notes, track events and the people you deal with, and handle everyday college tasks such as attendance, GPA and exam timetables. It is a full-stack MERN app with JWT authentication, per-user data, and light and dark themes.
 
-![TaskHive dashboard](./screenshots/dashboard.png)
+![StudyDesk dashboard](./screenshots/dashboard.png)
 
 ---
 
@@ -59,7 +59,7 @@ TaskHive is a personal workspace for planning your day, keeping notes, tracking 
 ## Project Structure
 
 ```
-TaskHive/
+StudyDesk/
 ├── backend/
 │   ├── controller/     # Request handlers
 │   ├── dao/            # Database queries
@@ -90,8 +90,8 @@ TaskHive/
 
 ### 1. Clone and install
 ```bash
-git clone https://github.com/Azzam-Abdul-Khadar/TaskHive.git
-cd TaskHive
+git clone https://github.com/azzamabdulkhadar/StudyDesk.git
+cd StudyDesk
 npm install            # root: installs concurrently
 npm run install-deps   # backend and frontend
 ```
@@ -100,7 +100,7 @@ npm run install-deps   # backend and frontend
 Create `backend/.env`:
 ```env
 PORT=3000
-DB_URL=mongodb://localhost:27017/taskhive
+DB_URL=mongodb://localhost:27017/studydesk
 JWT_SECRET=replace_with_a_long_random_string
 JWT_EXPIRES_IN=7d
 BASE_URL=http://localhost:3000

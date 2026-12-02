@@ -66,8 +66,8 @@ const SignUp = () => {
         transition={{ duration: 0.35, ease: "easeOut" }}
       >
         <div className={styles.logoRow}>
-          <div className={styles.logoIcon}><img src="/taskHive.png" alt="TaskHive logo" className={styles.logoImg} /></div>
-          <span className={styles.logoText}>TaskHive</span>
+          <div className={styles.logoIcon}><img src="/logo.png" alt="StudyDesk logo" className={styles.logoImg} /></div>
+          <span className={styles.logoText}>StudyDesk</span>
         </div>
 
         <h2 className={styles.heading}>Create your account</h2>
