@@ -220,7 +220,7 @@ const Settings = () => {
               <div className={styles.form}>
                 <div className={styles.panelHead}>
                   <h3>Appearance</h3>
-                  <p>Choose how TaskHive looks. The change applies immediately.</p>
+                  <p>Choose how StudyDesk looks. The change applies immediately.</p>
                 </div>
                 <div className={styles.themeGrid}>
                   {[{ m: "light", icon: Sun, label: "Light" }, { m: "dark", icon: Moon, label: "Dark" }].map(({ m, icon: Icon, label }) => (

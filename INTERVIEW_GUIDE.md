@@ -1,8 +1,8 @@
-# TaskHive - Interview Guide
+# StudyDesk - Interview Guide
 
 ## Project Overview
 
-TaskHive is a full-stack CRM (Customer Relationship Management) web application that helps users manage their leads/enquiries, schedule events, and organize notes — all in one place. It features a role-based protected dashboard with a clean, responsive UI.
+StudyDesk is a full-stack CRM (Customer Relationship Management) web application that helps users manage their leads/enquiries, schedule events, and organize notes — all in one place. It features a role-based protected dashboard with a clean, responsive UI.
 
 ---
 

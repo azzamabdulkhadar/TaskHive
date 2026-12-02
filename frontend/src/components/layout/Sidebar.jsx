@@ -54,7 +54,7 @@ const Sidebar = () => {
       {/* Logo */}
       <div className={styles.logo}>
         <div className={styles.logoIcon}>
-          <img src="/taskHive.png" alt="TaskHive" className={styles.logoImg} />
+          <img src="/logo.png" alt="StudyDesk" className={styles.logoImg} />
         </div>
         <AnimatePresence>
           {!collapsed && (
@@ -65,7 +65,7 @@ const Sidebar = () => {
               exit={{ opacity: 0, x: -8 }}
               transition={{ duration: 0.15 }}
             >
-              TaskHive
+              StudyDesk
             </motion.span>
           )}
         </AnimatePresence>

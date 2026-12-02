@@ -12,13 +12,13 @@ const sessionSlice = createSlice({
       state.user            = action.payload.user;
       state.token           = action.payload.token;
       state.isAuthenticated = true;
-      localStorage.setItem("th_token", action.payload.token);
+      localStorage.setItem("sd_token", action.payload.token);
     },
     logoutSuccess: (state) => {
       state.user            = null;
       state.token           = null;
       state.isAuthenticated = false;
-      localStorage.removeItem("th_token");
+      localStorage.removeItem("sd_token");
     },
     updateUser: (state, action) => {
       state.user = { ...state.user, ...action.payload };

@@ -14,7 +14,7 @@ import styles from "./Topbar.module.css";
 /* ─── Notification Panel ─────────────────────────────────── */
 // Initial notification data — defined once at module level (immutable seed only)
 const INITIAL_NOTIFICATIONS = [
-  { id: 1, text: "Welcome to TaskHive!", time: new Date(Date.now() - 1000 * 60 * 2),  read: false },
+  { id: 1, text: "Welcome to StudyDesk!", time: new Date(Date.now() - 1000 * 60 * 2),  read: false },
   { id: 2, text: "Start by creating your first note or event.", time: new Date(Date.now() - 1000 * 60 * 30), read: true },
 ];
 

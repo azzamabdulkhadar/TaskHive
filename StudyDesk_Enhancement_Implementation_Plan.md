@@ -1,12 +1,12 @@
-# TaskHive — Product Enhancement & UI/UX Implementation Plan
+# StudyDesk — Product Enhancement & UI/UX Implementation Plan
 
-> **Purpose:** Upgrade TaskHive from its current MERN productivity + CRM application into a polished, secure, scalable, and modern workspace for notes, events, leads, and personal productivity.
+> **Purpose:** Upgrade StudyDesk from its current MERN productivity + CRM application into a polished, secure, scalable, and modern workspace for notes, events, leads, and personal productivity.
 
 ---
 
 ## 1. Current Project Baseline
 
-TaskHive is currently a MERN-stack web application with:
+StudyDesk is currently a MERN-stack web application with:
 
 - React 19 + Vite
 - React Router
@@ -45,7 +45,7 @@ Additional product-level improvements are recommended below.
 
 ## New Direction
 
-TaskHive should become a **personal productivity + lightweight CRM workspace** where a user can:
+StudyDesk should become a **personal productivity + lightweight CRM workspace** where a user can:
 
 - Capture information quickly
 - Organize notes
@@ -69,7 +69,7 @@ The interface should feel like a modern professional workspace rather than a col
 Replace a basic page list with a clear workspace structure:
 
 ```text
-TaskHive
+StudyDesk
 │
 ├── Dashboard
 │
@@ -525,7 +525,7 @@ Later:
 
 # 10. Leads / CRM Enhancement
 
-This should become one of TaskHive's strongest modules.
+This should become one of StudyDesk's strongest modules.
 
 Current lead information includes:
 
@@ -659,7 +659,7 @@ Edit
 Delete
 ```
 
-This turns TaskHive from a simple contact manager into a useful lightweight CRM.
+This turns StudyDesk from a simple contact manager into a useful lightweight CRM.
 
 ---
 
@@ -679,7 +679,7 @@ Files
 ## Search UX
 
 ```text
-Search TaskHive...
+Search StudyDesk...
 
 Recent searches
 
@@ -1871,7 +1871,7 @@ For every feature:
 # 55. Final Target Architecture
 
 ```text
-                         TASKHIVE
+                         STUDYDESK
                             │
              ┌──────────────┴──────────────┐
              │                             │
@@ -1900,10 +1900,10 @@ For every feature:
 
 # 56. Final Product Experience
 
-The finished TaskHive experience should feel like:
+The finished StudyDesk experience should feel like:
 
 ```text
-OPEN TASKHIVE
+OPEN STUDYDESK
       ↓
 SEE WHAT NEEDS ATTENTION
       ↓
@@ -1976,7 +1976,7 @@ Use this exact order to minimize rework:
 
 # 58. Success Criteria
 
-TaskHive should ultimately satisfy these goals:
+StudyDesk should ultimately satisfy these goals:
 
 ### UX
 
@@ -2029,4 +2029,4 @@ Use an incremental modernization strategy:
 Secure → Standardize → Redesign → Enhance → Test → Optimize → Deploy
 ```
 
-This preserves the existing working functionality while gradually turning TaskHive into a significantly more complete and production-ready productivity/CRM application.
+This preserves the existing working functionality while gradually turning StudyDesk into a significantly more complete and production-ready productivity/CRM application.

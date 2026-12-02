@@ -8,7 +8,7 @@ const api = axios.create({
 
 // Attach JWT from localStorage on every request
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem("th_token");
+  const token = localStorage.getItem("sd_token");
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
@@ -18,7 +18,7 @@ api.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response?.status === 401) {
-      localStorage.removeItem("th_token");
+      localStorage.removeItem("sd_token");
       // Redirect to login only if not already there
       if (!window.location.pathname.includes("/login")) {
         window.location.href = "/login";

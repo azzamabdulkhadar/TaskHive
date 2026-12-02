@@ -60,8 +60,8 @@ const Login = () => {
       >
         {/* Logo */}
         <div className={styles.logoRow}>
-          <div className={styles.logoIcon}><img src="/taskHive.png" alt="TaskHive logo" className={styles.logoImg} /></div>
-          <span className={styles.logoText}>TaskHive</span>
+          <div className={styles.logoIcon}><img src="/logo.png" alt="StudyDesk logo" className={styles.logoImg} /></div>
+          <span className={styles.logoText}>StudyDesk</span>
         </div>
 
         <h2 className={styles.heading}>Welcome back</h2>
